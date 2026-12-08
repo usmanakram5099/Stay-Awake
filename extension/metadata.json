@@ -1,0 +1,7 @@
+{
+  "uuid": "stay-awake@stay-awake.local",
+  "name": "Stay Awake",
+  "description": "Click the top-bar icon to pause or restore automatic suspend.",
+  "shell-version": ["46", "47", "48", "49", "50", "51"],
+  "version": 1
+}
